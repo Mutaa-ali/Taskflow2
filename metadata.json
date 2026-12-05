@@ -1,0 +1,6 @@
+{
+  "name": "نظام السيطرة على الخزين",
+  "description": "نظام سطح مكتب متكامل للسيطرة على الخزين وإدارة المستودعات وحركات الإدخال والإخراج والجرد الفعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
